@@ -185,7 +185,7 @@ export default function MemoryDashboard() {
                       color: '#f4f4f5',
                     }}
                     labelStyle={{ color: '#a1a1aa' }}
-                    formatter={(value: number) => [value, 'Memories']}
+                    formatter={(value) => [value ?? 0, 'Memories']}
                   />
                   <Bar dataKey="count" fill="#3b82f6" radius={[6, 6, 0, 0]} />
                 </BarChart>
