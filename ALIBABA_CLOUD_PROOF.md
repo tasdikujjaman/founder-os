@@ -10,7 +10,10 @@ FounderOS backend is deployed on Alibaba Cloud ECS (Singapore region).
 
 ## Live URL
 
-> Will be added before submission deadline.
+https://founderos.flasho.app
+
+Running on Alibaba Cloud ECS - Singapore region (ap-southeast-1)
+Instance: ecs.t6-c1m1.large - Ubuntu 22.04
 
 ## Proof Recording
 
@@ -24,22 +27,20 @@ The entire Next.js application including all API routes runs on Alibaba Cloud EC
 ### 2. Qwen Cloud API (via Alibaba Cloud)
 All AI inference and embeddings run through Qwen Cloud, which is part of Alibaba Cloud's AI platform.
 
-```typescript
-import OpenAI from 'openai'
+    import OpenAI from 'openai'
 
-export const qwen = new OpenAI({
-  apiKey: process.env.QWEN_API_KEY,
-  baseURL: 'https://dashscope-intl.aliyuncs.com/compatible-mode/v1',
-})
+    export const qwen = new OpenAI({
+      apiKey: process.env.QWEN_API_KEY,
+      baseURL: 'https://dashscope-intl.aliyuncs.com/compatible-mode/v1',
+    })
 
-export async function getEmbedding(text: string): Promise<number[]> {
-  const response = await qwen.embeddings.create({
-    model: 'text-embedding-v3',
-    input: text,
-  })
-  return response.data[0].embedding
-}
-```
+    export async function getEmbedding(text: string): Promise<number[]> {
+      const response = await qwen.embeddings.create({
+        model: 'text-embedding-v3',
+        input: text,
+      })
+      return response.data[0].embedding
+    }
 
 ### 3. Memory Retrieval with Qwen Embeddings
 Every memory stored and retrieved uses Qwen's text-embedding-v3 model hosted on Alibaba Cloud infrastructure.

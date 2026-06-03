@@ -13,9 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "FounderOS — Decision intelligence that never forgets",
+  title: "FounderOS - Decision intelligence that never forgets",
   description:
-    "Every decision, every insight, every lesson — preserved and surfaced when it matters most.",
+    "Every decision, every insight, every lesson - preserved and surfaced when it matters most.",
+  icons: {
+    icon: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({

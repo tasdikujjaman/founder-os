@@ -9,11 +9,11 @@ export default function Home() {
           <h1 className="text-5xl md:text-7xl font-bold max-w-3xl leading-tight tracking-tight">
             FounderOS
             <span className="block text-2xl md:text-3xl mt-4 text-zinc-400 font-normal">
-              remembers every decision your startup has ever made — and stops you from repeating mistakes.
+              remembers every decision your startup has ever made - and stops you from repeating mistakes.
             </span>
           </h1>
           <p className="mt-6 text-zinc-500 max-w-lg text-lg leading-relaxed">
-            Every decision, every insight, every lesson — preserved and surfaced
+            Every decision, every insight, every lesson - preserved and surfaced
             when it matters most.
           </p>
           <Link
@@ -32,7 +32,7 @@ export default function Home() {
             },
             {
               title: 'Smart Recall',
-              desc: 'When you ask a question, FounderOS surfaces relevant past decisions — context you need, exactly when you need it.',
+              desc: 'When you ask a question, FounderOS surfaces relevant past decisions - context you need, exactly when you need it.',
             },
             {
               title: 'Co-founder Instinct',

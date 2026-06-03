@@ -1,14 +1,14 @@
-# FounderOS — Decision Memory System for Startups
+# FounderOS - Decision Memory System for Startups
 
-> Remembers every decision your startup has ever made — and stops you from repeating mistakes.
+> Remembers every decision your startup has ever made - and stops you from repeating mistakes.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## Overview
 
-FounderOS is an AI-powered decision intelligence platform built for early-stage founders. It automatically logs decisions, detects contradictions, scores memory importance, and surfaces relevant context when you need it most — powered by Qwen Cloud.
+FounderOS is an AI-powered decision intelligence platform built for early-stage founders. It automatically logs decisions, detects contradictions, scores memory importance, and surfaces relevant context when you need it most - powered by Qwen Cloud.
 
-Built for the [Global AI Hackathon Series with Qwen Cloud](https://qwencloud-hackathon.devpost.com/) — Track 4: Autopilot.
+Built for the [Global AI Hackathon Series with Qwen Cloud](https://qwencloud-hackathon.devpost.com/) - Track 4: Autopilot.
 
 ## The Problem
 
@@ -16,11 +16,15 @@ Founders lose thousands of decisions every year. Customer feedback gets buried i
 
 ## The Solution
 
-FounderOS acts as your startup's second brain. Every decision you log is stored, scored, and connected. When you're about to repeat a mistake, FounderOS stops you — automatically.
+FounderOS acts as your startup's second brain. Every decision you log is stored, scored, and connected. When you're about to repeat a mistake, FounderOS stops you - automatically.
 
 ## Demo Video
 
-> Coming soon — link will be added before submission deadline.
+> Coming soon - link will be added before submission deadline.
+
+## Live Demo
+
+[founderos.flasho.app](https://founderos.flasho.app)
 
 ## Proof of Alibaba Cloud Deployment
 
@@ -111,4 +115,4 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+MIT - see [LICENSE](LICENSE) for details.

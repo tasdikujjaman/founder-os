@@ -22,7 +22,7 @@ export async function POST(req: NextRequest) {
     // Save user message
     await saveMessage(convId, 'user', message)
 
-    // Proactive contradiction check — retrieve top 3 similar memories and check for contradiction
+    // Proactive contradiction check - retrieve top 3 similar memories and check for contradiction
     let contradictionWarning = ''
     try {
       const contradictionMemories = await retrieveMemories(message, 3, user.id)
@@ -45,11 +45,11 @@ export async function POST(req: NextRequest) {
         })
         const parsed = JSON.parse(contradictionCheck.choices[0].message.content || '{}')
         if (parsed.contradiction) {
-          contradictionWarning = `Before I answer — you previously decided "${parsed.memory_content || ''}". Keep that in mind.`
+          contradictionWarning = `Before I answer - you previously decided "${parsed.memory_content || ''}". Keep that in mind.`
         }
       }
     } catch {
-      // proactive check failed silently — don't block the response
+      // proactive check failed silently - don't block the response
     }
 
     // Classify intent
@@ -70,7 +70,7 @@ export async function POST(req: NextRequest) {
       intent = parsed.intent || 'question'
       tags = parsed.tags || []
     } catch {
-      // classification failed — default to question
+      // classification failed - default to question
     }
 
     let response = ''
@@ -91,13 +91,13 @@ export async function POST(req: NextRequest) {
           })
         }
       } catch {
-        // conflict detection failed — proceed without it
+        // conflict detection failed - proceed without it
       }
 
       try {
         await storeMemory(message, tags, user.id)
       } catch {
-        // memory storage failed — continue
+        // memory storage failed - continue
       }
 
       try {
