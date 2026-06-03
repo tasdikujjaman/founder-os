@@ -17,7 +17,7 @@ Instance: ecs.t6-c1m1.large - Ubuntu 22.04
 
 ## Proof Recording
 
-> Will be added before submission deadline.
+[![Watch Deployment Proof](https://img.youtube.com/vi/b9peSUwCeME/maxresdefault.jpg)](https://youtu.be/b9peSUwCeME)
 
 ## Alibaba Cloud Services Used
 

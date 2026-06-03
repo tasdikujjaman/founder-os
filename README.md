@@ -30,6 +30,8 @@ FounderOS acts as your startup's second brain. Every decision you log is stored,
 
 See [ALIBABA_CLOUD_PROOF.md](ALIBABA_CLOUD_PROOF.md) for deployment proof and Alibaba Cloud service usage.
 
+[![Watch Deployment Proof](https://img.youtube.com/vi/b9peSUwCeME/maxresdefault.jpg)](https://youtu.be/b9peSUwCeME)
+
 ## Key Features
 
 **Memory Engine**
