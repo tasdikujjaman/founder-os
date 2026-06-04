@@ -20,7 +20,7 @@ FounderOS acts as your startup's second brain. Every decision you log is stored,
 
 ## Demo Video
 
-> Coming soon - link will be added before submission deadline.
+[![Watch Demo](https://img.youtube.com/vi/ccz46mreugg/maxresdefault.jpg)](https://youtu.be/ccz46mreugg)
 
 ## Live Demo
 
